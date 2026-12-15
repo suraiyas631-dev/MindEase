@@ -43,7 +43,7 @@ MindEase uses a mobile-first interface with a calm visual direction, clear navig
 - **Application frontend, backend, database, authentication, and deployment technologies:** not selected or verified yet.
 
 ## Figma Prototype
-[Open the MindEase interactive prototype](https://www.figma.com/proto/LzlQHjLRUInHEP9hNAy0n7/MindEase--Updated?node-id=73-2&p=f&t=cCNHjkrrngLdzv30-1&scaling=min-zoom&content-scaling=fixed&page-id=67%3A3&starting-point-node-id=73%3A2&show-proto-sidebar=1)
+[Open the MindEase interactive prototype](https://www.figma.com/proto/LzlQHjLRUInHEP9hNAy0n7/MindEase--Updated?node-id=73-2&p=f&t=xsUhUV9lAOCQbi1Z-1&scaling=scale-down&content-scaling=fixed&page-id=67%3A3&starting-point-node-id=73%3A2&show-proto-sidebar=1)
 
 ## Screenshots
 Screenshots have not yet been exported and committed to this repository. Add approved Figma exports under `assets/screenshots/` and reference them here once available. Avoid publishing screens containing real personal, student, or counselling data.
